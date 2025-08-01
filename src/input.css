@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+  :root {
+    --font-primary: 'Roboto', sans-serif;
+  }
+
+  .font-primary {
+    font-family: var(--font-primary);
+  }
